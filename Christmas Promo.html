@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MadBeatsWarehouse Christmas Promo</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Orbitron:wght@500;900&family=Great+Vibes&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Custom Styles & Animations */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #050505;
+            overflow-x: hidden;
+        }
+
+        .font-studio {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .font-script {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        /* Neon Glow Effects */
+        .neon-text-red {
+            text-shadow: 0 0 5px #ef4444, 0 0 10px #ef4444, 0 0 20px #b91c1c;
+        }
+
+        .neon-text-green {
+            text-shadow: 0 0 5px #22c55e, 0 0 10px #22c55e;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .gold-border {
+            border: 2px solid #bf953f;
+            box-shadow: 0 0 10px #bf953f;
+        }
+
+        /* Snow Animation */
+        .snowflake {
+            color: #fff;
+            font-size: 1em;
+            font-family: Arial, sans-serif;
+            text-shadow: 0 0 5px #000;
+            position: fixed;
+            top: -10%;
+            z-index: 9999;
+            user-select: none;
+            cursor: default;
+            animation-name: snowflakes-fall, snowflakes-shake;
+            animation-duration: 10s, 3s;
+            animation-timing-function: linear, ease-in-out;
+            animation-iteration-count: infinite, infinite;
+            animation-play-state: running, running;
+        }
+
+        .snowflake:nth-of-type(0) { left: 1%; animation-delay: 0s, 0s; }
+        .snowflake:nth-of-type(1) { left: 10%; animation-delay: 1s, 1s; }
+        .snowflake:nth-of-type(2) { left: 20%; animation-delay: 6s, 0.5s; }
+        .snowflake:nth-of-type(3) { left: 30%; animation-delay: 4s, 2s; }
+        .snowflake:nth-of-type(4) { left: 40%; animation-delay: 2s, 2s; }
+        .snowflake:nth-of-type(5) { left: 50%; animation-delay: 8s, 3s; }
+        .snowflake:nth-of-type(6) { left: 60%; animation-delay: 6s, 2s; }
+        .snowflake:nth-of-type(7) { left: 70%; animation-delay: 2.5s, 1s; }
+        .snowflake:nth-of-type(8) { left: 80%; animation-delay: 1s, 0s; }
+        .snowflake:nth-of-type(9) { left: 90%; animation-delay: 3s, 1.5s; }
+
+        @keyframes snowflakes-fall {
+            0% { top: -10%; }
+            100% { top: 100%; }
+        }
+
+        @keyframes snowflakes-shake {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(80px); }
+        }
+
+        /* Pulse Animation for CTA */
+        @keyframes pulse-gold {
+            0% { box-shadow: 0 0 0 0 rgba(191, 149, 63, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(191, 149, 63, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(191, 149, 63, 0); }
+        }
+
+        .btn-pulse {
+            animation: pulse-gold 2s infinite;
+        }
+
+        .bg-studio-texture {
+            background-image:
+                radial-gradient(circle at 50% 50%, rgba(20, 20, 20, 0.8), rgba(0, 0, 0, 0.95)),
+                repeating-linear-gradient(45deg, #111 0, #111 1px, #000 0, #000 50%);
+            background-size: cover, 10px 10px;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen py-10 px-4 bg-black">
+
+    <!-- Snow Effect -->
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+    </div>
+
+    <!-- Flyer Container -->
+    <div class="relative w-full max-w-md bg-studio-texture rounded-3xl overflow-hidden shadow-2xl border-4 border-gray-900 text-center text-white pb-8">
+
+        <!-- Top Decorative Lights -->
+        <div class="absolute top-0 w-full h-4 flex justify-between px-4 z-10">
+            <div class="w-2 h-6 bg-red-500 rounded-b-full shadow-[0_0_10px_#ef4444] animate-pulse"></div>
+            <div class="w-2 h-6 bg-green-500 rounded-b-full shadow-[0_0_10px_#22c55e] animate-pulse delay-75"></div>
+            <div class="w-2 h-6 bg-yellow-500 rounded-b-full shadow-[0_0_10px_#eab308] animate-pulse delay-150"></div>
+            <div class="w-2 h-6 bg-red-500 rounded-b-full shadow-[0_0_10px_#ef4444] animate-pulse delay-300"></div>
+            <div class="w-2 h-6 bg-green-500 rounded-b-full shadow-[0_0_10px_#22c55e] animate-pulse delay-500"></div>
+            <div class="w-2 h-6 bg-yellow-500 rounded-b-full shadow-[0_0_10px_#eab308] animate-pulse delay-700"></div>
+        </div>
+
+        <!-- Header Section -->
+        <div class="pt-12 pb-6 px-4 bg-gradient-to-b from-red-900/50 to-transparent">
+            <div class="mb-2 text-gold opacity-80 font-studio tracking-widest text-xs uppercase">Est. 2024</div>
+            <h1 class="font-studio text-3xl md:text-4xl font-black leading-tight tracking-tighter text-white drop-shadow-lg">
+                MADBEATS<br>
+                <span class="text-yellow-400 neon-text-red">WAREHOUSE</span><br>
+                STUDIOS
+            </h1>
+            <div class="mt-2 flex justify-center items-center gap-2">
+                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                <span class="text-gray-300 text-xs tracking-widest uppercase">Premium Sound Quality</span>
+                <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+            </div>
+        </div>
+
+        <!-- Hero/Promo Title -->
+        <div class="relative py-6">
+            <i class="fa-solid fa-holly-berry text-green-600 text-4xl absolute left-4 top-2 opacity-80 rotate-[-15deg]"></i>
+            <i class="fa-solid fa-candy-cane text-red-600 text-4xl absolute right-4 bottom-2 opacity-80 rotate-[15deg]"></i>
+
+            <h2 class="font-script text-5xl md:text-6xl text-white gold-gradient drop-shadow-md transform -rotate-2">
+                Christmas
+            </h2>
+            <h2 class="font-studio text-4xl md:text-5xl font-black text-white uppercase mt-[-10px] tracking-wide neon-text-green">
+                PROMO
+            </h2>
+            <p class="mt-2 text-gray-300 italic text-sm">Unleash your sound this holiday season</p>
+        </div>
+
+        <!-- Services / Offers -->
+        <div class="px-6 space-y-4 my-4">
+
+            <!-- Offer Item 1 -->
+            <div class="bg-gray-900/80 backdrop-blur-sm p-4 rounded-xl border border-gray-700 flex items-center justify-between group hover:border-red-500 transition-colors duration-300">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-red-900/30 flex items-center justify-center text-red-500">
+                        <i class="fa-solid fa-microphone-lines text-lg"></i>
+                    </div>
+                    <div class="text-left">
+                        <h3 class="font-bold uppercase text-sm">Recording Session</h3>
+                        <p class="text-xs text-gray-400">Professional Vocal Booth</p>
+                    </div>
+                </div>
+                <span class="text-green-400 font-bold font-studio text-sm">DISCOUNTED</span>
+            </div>
+
+            <!-- Offer Item 2 -->
+            <div class="bg-gray-900/80 backdrop-blur-sm p-4 rounded-xl border border-gray-700 flex items-center justify-between group hover:border-yellow-500 transition-colors duration-300">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-yellow-900/30 flex items-center justify-center text-yellow-500">
+                        <i class="fa-solid fa-sliders text-lg"></i>
+                    </div>
+                    <div class="text-left">
+                        <h3 class="font-bold uppercase text-sm">Mix & Mastering</h3>
+                        <p class="text-xs text-gray-400">Industry Standard Quality</p>
+                    </div>
+                </div>
+                <span class="text-green-400 font-bold font-studio text-sm">PROMO DEAL</span>
+            </div>
+
+            <!-- Offer Item 3 -->
+            <div class="bg-gray-900/80 backdrop-blur-sm p-4 rounded-xl border border-gray-700 flex items-center justify-between group hover:border-green-500 transition-colors duration-300">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-green-900/30 flex items-center justify-center text-green-500">
+                        <i class="fa-solid fa-drum text-lg"></i>
+                    </div>
+                    <div class="text-left">
+                        <h3 class="font-bold uppercase text-sm">Beat Production</h3>
+                        <p class="text-xs text-gray-400">Exclusive Custom Beats</p>
+                    </div>
+                </div>
+                <span class="text-green-400 font-bold font-studio text-sm">% OFF</span>
+            </div>
+
+        </div>
+
+        <!-- Producer Section -->
+        <div class="mt-6 mb-8">
+            <div class="inline-block px-6 py-2 border-y border-gray-700 bg-black/50">
+                <p class="text-gray-400 text-xs uppercase tracking-widest mb-1">Lead Engineer / Producer</p>
+                <p class="text-xl font-bold text-white tracking-wide flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-headphones-simple text-red-500"></i>
+                    djloxzy
+                    <i class="fa-solid fa-headphones-simple text-red-500"></i>
+                </p>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="px-6 mb-4">
+            <p class="text-sm text-gray-300 mb-3">Limited Slots Available! Book Now:</p>
+            <a href="https://wa.me/2347035625374" target="_blank" class="btn-pulse block w-full py-4 bg-green-600 hover:bg-green-500 text-white rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-lg flex items-center justify-center gap-3">
+                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                BOOK SESSION
+            </a>
+
+            <div class="mt-6 flex justify-center items-center gap-2 text-gray-400 font-studio">
+                <i class="fa-solid fa-phone text-xs"></i>
+                <span class="text-lg tracking-wider font-bold text-white">0703 562 5374</span>
+            </div>
+        </div>
+
+        <!-- Footer Decor -->
+        <div class="absolute bottom-0 w-full h-2 bg-gradient-to-r from-red-600 via-yellow-500 to-green-600"></div>
+    </div>
+
+    <div class="fixed bottom-4 right-4 text-white/20 text-xs">
+        &copy; MadBeatsWarehouse
+    </div>
+
+    <script>
+        // Simple script to ensure snowflakes don't block clicking
+        document.querySelector('.snowflakes').style.pointerEvents = 'none';
+    </script>
+</body>
+</html>
